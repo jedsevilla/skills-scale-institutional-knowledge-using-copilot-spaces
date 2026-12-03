@@ -1,10 +1,14 @@
 # OctoAcme Project Management Docs
 
-OctoAcme uses a collaborative, iterative project management process grounded in customer-first principles, clear ownership, and measurable outcomes. Projects move through initiation, planning, execution, release, and closeout. A named Project Manager and Product Manager coordinate delivery, priorities, risks, and stakeholder communications, while developers, QA/testing, and stakeholders contribute design, implementation, validation, and approvals.
+OctoAcme uses a collaborative, end-to-end project management process: teams initiate projects and establish roles, plan work and milestones, execute and track progress, communicate risks and decisions, coordinate releases and deployments, and use retrospectives to drive continuous improvement. Consult the process documents below for detailed guidance.
 
-Initiation confirms the business need, success metrics, stakeholders, timeline, and resources through a project one-pager. Planning turns approved work into a prioritized backlog with acceptance criteria, estimates, dependencies, a Definition of Done, a release plan, milestones, and an initial risk register. Execution uses project-board workflows and regular standups, demos, delivery reviews, pull requests, automated testing, and security checks to maintain transparent, small, testable increments. Progress, metrics, blockers, and risks are communicated through scheduled syncs and escalation from the team to the PM, Product Lead or dependent teams, and sponsor.
+## Project Management Overview
 
-Releases follow explicit pre-release and deployment requirements, including met acceptance criteria, passing CI and security checks, smoke tests, rollback plans, release notes, and post-deployment verification. Retrospectives after sprints, releases, milestones, or incidents identify successes and improvements, then convert findings into owner-assigned, time-bound backlog actions. The result is a repeatable lifecycle that emphasizes quality, visibility, controlled risk, and continuous improvement.
+OctoAcme projects begin with initiation, where teams validate the business need, identify stakeholders and success metrics, establish the project roles, and decide whether work should proceed into planning. During planning, the team turns the approved initiative into a prioritized backlog with acceptance criteria, estimates, dependencies, a Definition of Done, milestones, and a release plan.
+
+Execution is iterative and transparent: delivery teams use project boards, regular standups and syncs, demos, pull request reviews, automated testing, and progress metrics to deliver and track work. Risks and dependencies are maintained in a risk register, monitored through a clear escalation path, and communicated regularly to stakeholders through shared status updates and decision logs.
+
+Releases follow standardized pre-release checks, deployment verification, rollback planning, and stakeholder communication. After sprints, releases, milestones, or incidents, teams hold retrospectives to capture lessons, assign improvement actions with owners and due dates, and track follow-through to support continuous improvement.
 
 ## Documentation
 
